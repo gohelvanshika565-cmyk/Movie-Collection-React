@@ -1,16 +1,89 @@
-# React + Vite
+# 🎬 Movie Collection
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Movie Collection web application** built with **React.js, JavaScript, and CSS**.
 
-Currently, two official plugins are available:
+This project showcases a collection of movies in a clean, simple, and user-friendly interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
 
-## React Compiler
+🚀 **[View Live Demo →](https://movie-collection-0.netlify.app/)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+* 🎬 Browse a collection of movies
+* 🖼️ Display movie posters and details
+* 🔎 Easy-to-use movie interface
+* 📱 Responsive design
+* 🎨 Clean and modern UI
+* ⚡ Fast performance with Vite
+* 📂 Movie data managed using JSON
+* ♻️ Reusable React components
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+* **React.js** — Frontend development
+* **JavaScript** — Application logic
+* **CSS** — Styling and responsive design
+* **Vite** — Development and build tool
+* **JSON Server** — Movie data/API
+
+## 📂 Project Structure
+
+```text
+Movie-Collection-React/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── ...
+│
+├── movie.json
+├── package.json
+├── package-lock.json
+├── vite.config.js
+├── eslint.config.js
+└── README.md
+```
+
+## 🚀 Run Locally
+
+### Clone the repository
+
+```bash
+git clone https://github.com/gohelvanshika565-cmyk/Movie-Collection-React.git
+```
+
+### Navigate to the project
+
+```bash
+cd Movie-Collection-React
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start the development server
+
+```bash
+npm run dev
+```
+
+## 🔗 Project Links
+
+* 🌐 **Live Demo:** https://movie-collection-0.netlify.app/
+* 💻 **GitHub Repository:** https://github.com/gohelvanshika565-cmyk/Movie-Collection-React
+
+## 👩‍💻 Author
+
+**Vanshika Gohel**
+
+Frontend Developer
+
+---
+
+⭐ If you like this project, feel free to give it a star!
